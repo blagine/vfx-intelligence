@@ -1,0 +1,4 @@
+interface:
+  display_name: "VFX Intelligence"
+  short_description: "Design and refine Unity and cross-engine game VFX"
+  default_prompt: "Use $vfx-intelligence to refine this effect in the game's art style, review the result in gameplay with available sound, and fix the most important remaining weakness."

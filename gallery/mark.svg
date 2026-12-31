@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80" role="img" aria-label="VFX Intelligence">
+  <rect x="1" y="1" width="78" height="78" rx="20" fill="#101720" stroke="#36414A" stroke-width="2"/>
+  <path d="M12 20C25 20 28 41 36 56M13 36C21 36 26 45 32 57" stroke="#FF9E57" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+  <path d="M33 29C39 43 37 46 36 59 45 48 51 34 65 29M41 61C50 52 54 47 65 45" stroke="#66E3DC" stroke-width="4.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M49 9C51 19 52 20 62 22 52 24 51 25 49 35 47 25 46 24 36 22 46 20 47 19 49 9Z" fill="#FFF2DC"/>
+  <circle cx="36" cy="60" r="5" fill="#FFF2DC"/>
+  <circle cx="24" cy="18" r="2.6" fill="#FF9E57"/>
+  <circle cx="62" cy="56" r="2.6" fill="#66E3DC"/>
+</svg>
